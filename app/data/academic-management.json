@@ -1,0 +1,18 @@
+{
+  "sectionId": "PUB-010-03",
+  "slug": "academic-management",
+  "eyebrow": "Academic Management",
+  "headline": [
+    { "text": "Streamline Teaching, Assessment and ", "highlight": false },
+    { "text": "Results", "highlight": true }
+  ],
+  "description": "Manage the entire academic life cycle — from classes and subjects to assessments, grading and result publishing — all in one place.",
+  "features": [
+    { "id": "academic-1", "title": "Classes & Subjects", "description": "Set up classes, arms and subjects for each term and session.", "icon": "layers", "tone": "green" },
+    { "id": "academic-2", "title": "Report Cards & Results", "description": "Generate report cards and publish results to parents and students.", "icon": "file-text", "tone": "yellow" },
+    { "id": "academic-3", "title": "Assessments & Exams", "description": "Record CA scores, conduct exams and manage assessment rules.", "icon": "clipboard-check", "tone": "blue" },
+    { "id": "academic-4", "title": "Lesson Notes", "description": "Create and organize lesson notes for each subject.", "icon": "book-open", "tone": "blue" },
+    { "id": "academic-5", "title": "Grading & Computation", "description": "Use flexible grading systems with automatic result computation.", "icon": "chart-no-axes-column-increasing", "tone": "purple" },
+    { "id": "academic-6", "title": "Assignments", "description": "Give, collect and track student assignments.", "icon": "monitor", "tone": "green" }
+  ]
+}

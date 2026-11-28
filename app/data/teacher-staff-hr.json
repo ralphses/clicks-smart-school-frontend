@@ -1,0 +1,31 @@
+{
+  "sectionId": "PUB-010-07",
+  "eyebrow": "Teacher, Staff & HR Management",
+  "headline": {
+    "prefix": "Empower Your Teachers and Staff, and Manage",
+    "highlight": "School People with Ease"
+  },
+  "description": "Support your school team with the tools to teach, collaborate, manage staff records and handle HR operations.",
+  "features": [
+    { "id": "feature-1", "title": "Teacher Portal", "description": "Manage classes, CA, results, lesson notes and assignments.", "icon": "graduation-cap", "tone": "green" },
+    { "id": "feature-2", "title": "Staff Records", "description": "Keep updated profiles, roles, qualifications and documents.", "icon": "users", "tone": "yellow" },
+    { "id": "feature-3", "title": "Staff Attendance", "description": "Track staff attendance, punctuality and work schedules.", "icon": "calendar-days", "tone": "blue" },
+    { "id": "feature-4", "title": "Leave & HR Requests", "description": "Handle leave applications, approvals and staff HR workflows.", "icon": "briefcase-business", "tone": "purple" },
+    { "id": "feature-5", "title": "Performance & Appraisal", "description": "Set goals, track performance and record appraisals.", "icon": "book-open", "tone": "purple" },
+    { "id": "feature-6", "title": "Training & Development", "description": "Plan and track staff training, certifications and capacity building.", "icon": "chart-no-axes-column-increasing", "tone": "green" }
+  ],
+  "dashboardSample": {
+    "academicSession": "2026/2027",
+    "term": "Term 1",
+    "totalStaff": 87,
+    "teachers": 56,
+    "nonTeaching": 18,
+    "attendanceRate": "95%",
+    "staff": [
+      { "name": "Mrs. Okafor, Ifeoma", "role": "Teacher", "status": "Active" },
+      { "name": "Mr. Adeyemi, Tunde", "role": "Subject Head", "status": "Active" },
+      { "name": "Mrs. Musa, Amina", "role": "Administrator", "status": "Active" }
+    ]
+  },
+  "publicationNote": "Dashboard figures and names are illustrative. Leave, appraisal and training modules must not be represented as live unless confirmed implemented."
+}

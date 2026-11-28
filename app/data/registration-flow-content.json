@@ -1,0 +1,7 @@
+{
+  "brand": "Clicks Smart Schools",
+  "steps": [
+    { "id": "ONB-001", "label": "Create Account" },
+    { "id": "ONB-002", "label": "Verify Contact" }
+  ]
+}

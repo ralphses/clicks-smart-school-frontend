@@ -1,0 +1,30 @@
+{
+  "sectionId": "PUB-010-04",
+  "eyebrow": "Attendance & School Operations",
+  "headline": [
+    { "text": "Keep Your School Organized and Running ", "highlight": false },
+    { "text": "Smoothly", "highlight": true }
+  ],
+  "description": "Track attendance, manage timetables, academic calendars and key school operations with ease.",
+  "features": [
+    { "id": "student-attendance", "title": "Student Attendance", "description": "Take and track daily student attendance by class with reports.", "tone": "green", "icon": "calendar-check" },
+    { "id": "staff-attendance", "title": "Staff Attendance", "description": "Record and monitor staff attendance and punctuality.", "tone": "yellow", "icon": "users" },
+    { "id": "class-timetables", "title": "Class Timetables", "description": "Create and manage class and teacher timetables effortlessly.", "tone": "blue", "icon": "calendar-days" },
+    { "id": "academic-calendar", "title": "Academic Calendar & Events", "description": "Plan key academic activities, holidays and school events.", "tone": "purple", "icon": "calendar-star" },
+    { "id": "terms-sessions", "title": "Term & Session Management", "description": "Set up academic sessions and terms with flexible calendars.", "tone": "purple", "icon": "calendar-range" },
+    { "id": "attendance-reports", "title": "Attendance Reports", "description": "View attendance summaries and trends for students and staff.", "tone": "green", "icon": "chart-no-axes-column-increasing" }
+  ],
+  "sampleDashboardData": {
+    "class": "JSS 2A",
+    "dateLabel": "Today",
+    "present": 36,
+    "absent": 2,
+    "attendanceRate": "94%",
+    "rows": [
+      { "student": "Adeyemi, Tolu", "status": "Present" },
+      { "student": "Okafor, Grace", "status": "Present" },
+      { "student": "Ibrahim, Musa", "status": "Absent" }
+    ],
+    "disclaimer": "Illustrative design data only; not live metrics."
+  }
+}

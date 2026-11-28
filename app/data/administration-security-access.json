@@ -1,0 +1,27 @@
+{
+  "sectionId": "PUB-010-10",
+  "eyebrow": "School Administration, Security & Access",
+  "heading": { "before": "Manage Your School Securely and Efficiently with ", "highlight": "Total Control" },
+  "description": "Run your school with a powerful, secure and flexible administration system built for growth and peace of mind.",
+  "features": [
+    { "id": "01", "title": "School Administration", "description": "Configure school details, academic structure, sessions, terms and key settings.", "icon": "settings", "tone": "green", "availability": "verify-before-publication" },
+    { "id": "02", "title": "Roles & Access Control", "description": "Define user roles and permissions (e.g., Admin, Teacher, Parent, Student, Bursar) with fine-grained access.", "icon": "users", "tone": "amber", "availability": "verify-before-publication" },
+    { "id": "03", "title": "Multi-School Support", "description": "Manage multiple schools from a single platform with data isolation and central oversight.", "icon": "network", "tone": "blue", "availability": "verify-before-publication" },
+    { "id": "04", "title": "Data Security & Privacy", "description": "Keep school data safe with industry best practices, encryption and regular backups.", "icon": "shield", "tone": "purple", "availability": "verify-before-publication" },
+    { "id": "05", "title": "Audit & Activity Logs", "description": "Track user actions, changes and key activities for accountability and compliance.", "icon": "database", "tone": "purple", "availability": "verify-before-publication" },
+    { "id": "06", "title": "Backup & Reliability", "description": "Automated backups, quick recovery and a reliable, always-on platform for your school.", "icon": "cloud", "tone": "green", "availability": "verify-before-publication" }
+  ],
+  "demo": {
+    "school": "Clicks International School",
+    "schools": 1,
+    "users": 256,
+    "classes": 28,
+    "subjects": 92,
+    "systemStatus": "Active System",
+    "systemHealth": "100%",
+    "lastBackup": "Today, 2:00 AM",
+    "uptime": "99.9%",
+    "roles": ["School Admin", "Teacher", "Student", "Parent / Guardian", "Bursar"],
+    "disclaimer": "All statistics, status, uptime and backup claims are illustrative only."
+  }
+}

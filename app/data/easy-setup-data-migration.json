@@ -1,0 +1,34 @@
+{
+  "sectionId": "PUB-010-11",
+  "eyebrow": "Easy Setup & Data Migration",
+  "headline": { "before": "Get Your School Up and Running Quickly with a ", "highlight": "Smooth Setup" },
+  "description": "Start fast, bring in your existing data and be ready for the new term with confidence.",
+  "features": [
+    { "id": "quick-setup", "title": "Quick & Guided Setup", "description": "A simple, step-by-step setup to get your school live in no time.", "icon": "zap", "tone": "green" },
+    { "id": "bulk-migration", "title": "Bulk Data Migration", "description": "Import legacy data (students, staff, results, fees, etc.) securely and easily.", "icon": "database", "tone": "yellow" },
+    { "id": "excel-csv", "title": "Import from Excel/CSV", "description": "Use ready-made templates to upload your school data in bulk.", "icon": "file-spreadsheet", "tone": "blue" },
+    { "id": "validation", "title": "Data Validation", "description": "Automatic checks to ensure your data is accurate, complete and ready to use.", "icon": "check-square", "tone": "purple" },
+    { "id": "support", "title": "Onboarding Support", "description": "Guidance, resources and expert assistance throughout your setup.", "icon": "school", "tone": "purple" },
+    { "id": "minimal-disruption", "title": "Minimal Disruption", "description": "Move to a modern, digital system without interrupting school operations.", "icon": "refresh-cw", "tone": "green" }
+  ],
+  "illustrativeDashboard": {
+    "title": "School Setup",
+    "steps": ["Create School", "Academic Setup", "Data Migration", "Go Live"],
+    "heading": "Import Your School Data",
+    "description": "Upload students, staff, results, fees and other records from Excel or CSV.",
+    "uploadLabel": "Browse File",
+    "progress": [
+      { "label": "Students", "percent": 100 },
+      { "label": "Staff", "percent": 100 },
+      { "label": "Classes", "percent": 100 },
+      { "label": "Results", "percent": 98 },
+      { "label": "Fees & Payments", "percent": 100 }
+    ],
+    "disclaimer": "Illustrative interface and percentages; not actual migration progress."
+  },
+  "publicationNotes": [
+    "Confirm bulk import formats, validation and supported record types with the current backend.",
+    "Do not promise expert onboarding support unless operationally available.",
+    "Migration progress values are design examples."
+  ]
+}

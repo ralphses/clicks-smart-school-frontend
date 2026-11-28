@@ -1,0 +1,20 @@
+{
+  "id": "PUB-010-06",
+  "eyebrow": "Parent Engagement & Communication",
+  "headline": { "prefix": "Keep Parents Informed and Actively Involved in ", "highlight": "Their Child’s Learning" },
+  "description": "Strengthen the home–school partnership with real-time updates, results, fees, notices and two-way communication.",
+  "features": [
+    { "id": "real-time-updates", "title": "Real-Time Updates", "description": "Keep parents informed on attendance, results, fees and key activities.", "icon": "bell", "tone": "green" },
+    { "id": "announcements-notices", "title": "Announcements & Notices", "description": "Send important school information to parents instantly.", "icon": "message-square", "tone": "yellow" },
+    { "id": "results-progress", "title": "Results & Progress", "description": "Allow parents to view report cards, term results and academic progress.", "icon": "chart-column", "tone": "blue" },
+    { "id": "fees-payment-status", "title": "Fees & Payment Status", "description": "Let parents check invoices, make payments and download receipts.", "icon": "credit-card", "tone": "purple" },
+    { "id": "multi-channel", "title": "Multi-Channel Communication", "description": "Reach parents via in-app messages, SMS, WhatsApp or email.", "icon": "messages-square", "tone": "purple" },
+    { "id": "parent-portal", "title": "Parent Portal", "description": "A simple, secure portal for parents to follow their child’s school journey.", "icon": "users", "tone": "green" }
+  ],
+  "dashboardDemo": {
+    "channels": [{ "name": "Email", "sent": "1,248" }, { "name": "WhatsApp", "sent": "2,406" }, { "name": "SMS", "sent": "3,120" }, { "name": "Notices", "published": "24" }],
+    "announcements": [{ "title": "School Resumption", "date": "Mon, Nov 10" }, { "title": "Term 1 Results Released", "date": "Fri, Oct 31" }, { "title": "PTA Meeting", "date": "Sun, Nov 16" }],
+    "engagement": "96%", "activeParents": "1,152 of 1,200", "disclaimer": "All figures, messages and dates are fictional design placeholders."
+  },
+  "capabilityDisclaimer": "Verify live support for two-way messaging, SMS, WhatsApp, online payments, and instant notifications before publishing feature claims."
+}

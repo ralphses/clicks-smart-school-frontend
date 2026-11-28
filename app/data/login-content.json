@@ -1,0 +1,26 @@
+{
+  "screenId": "ONB-004",
+  "heading": "Log in to your account",
+  "description": "Enter your email or phone number and password to continue.",
+  "identifierLabel": "Verified email or international phone",
+  "identifierPlaceholder": "Enter your verified email or phone number",
+  "passwordLabel": "Password",
+  "passwordPlaceholder": "Enter your password",
+  "forgotPassword": "Forgot your password?",
+  "submit": "Log In",
+  "registrationPrompt": "Don't have an account?",
+  "registrationLink": "Create an account",
+  "sideHeading": "Welcome back to Clicks Smart Schools",
+  "sideDescription": "Access your school dashboard and keep your school running smoothly.",
+  "errorCopy": {
+    "requiredIdentifier": "Enter your email address or phone number.",
+    "invalidIdentifier": "Enter a valid email address or international phone number.",
+    "requiredPassword": "Enter your password.",
+    "invalidCredentials": "The email/phone or password is incorrect. Please try again.",
+    "unverified": "Your account needs verification before you can log in.",
+    "locked": "Your account is temporarily locked. Please try again later or reset your password.",
+    "rateLimited": "Too many attempts. Please wait a little while before trying again.",
+    "offline": "Unable to connect. Check your internet connection and try again.",
+    "unexpected": "We could not log you in right now. Please try again."
+  }
+}

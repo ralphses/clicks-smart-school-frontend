@@ -1,0 +1,12 @@
+{
+  "title": "Finish setting up your school",
+  "subtitle": "Get your school ready on Clicks Smart Schools. Choose a task below to get started.",
+  "steps": [
+    {"id":"profile","title":"School Profile & Branding","description":"Set up your school’s basic information, contact details and logo."},
+    {"id":"session","title":"Academic Session & Terms","description":"Create academic sessions, terms and key dates."},
+    {"id":"classes","title":"Classes & Subjects","description":"Set up academic levels, classes/arms and subjects."},
+    {"id":"offerings","title":"Subject Offerings","description":"Choose which subjects run for each class arm and term."},
+    {"id":"assessments","title":"CA & Exam Setup","description":"Configure assessment components for every subject offering."},
+    {"id":"review","title":"Review & Complete","description":"Review your setup, fix any gaps and go live."}
+  ]
+}

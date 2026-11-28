@@ -1,0 +1,36 @@
+{
+  "sectionId": "PUB-010-08",
+  "eyebrow": "Career Guidance & Student Intelligence",
+  "headline": {
+    "before": "Guide Every Student Toward the Right Future with ",
+    "highlight": "AI-Powered Insights"
+  },
+  "description": "Help students discover their strengths, explore career paths, meet academic requirements and make informed study choices.",
+  "features": [
+    { "id": "career-01", "title": "Career Path Prediction", "description": "Recommend suitable careers based on student interests, performance and strengths.", "icon": "target", "tone": "purple", "availability": "planned" },
+    { "id": "career-02", "title": "JAMB & Admission Info", "description": "Access verified UTME subjects, O-level requirements and lists of schools and courses.", "icon": "graduation-cap", "tone": "yellow", "availability": "planned" },
+    { "id": "career-03", "title": "Student Profiling & Insights", "description": "Explore academic performance, interests and skills to guide better choices.", "icon": "chart-no-axes-column-increasing", "tone": "blue", "availability": "planned" },
+    { "id": "career-04", "title": "Career Exploration", "description": "Discover career options, required subjects, qualifications and future opportunities.", "icon": "compass", "tone": "green", "availability": "planned" },
+    { "id": "career-05", "title": "Study Planning", "description": "Get subject combinations, learning resources and a personalized study roadmap.", "icon": "book-open", "tone": "purple", "availability": "planned" },
+    { "id": "career-06", "title": "University & Course Guide", "description": "Explore accredited institutions, course details and admission requirements in one place.", "icon": "school", "tone": "blue", "availability": "planned" }
+  ],
+  "illustrativeDashboard": {
+    "student": "Okafor, Praise",
+    "class": "SSS 2",
+    "age": 16,
+    "careerMatchPercent": 92,
+    "recommendedPaths": [
+      { "name": "Medicine & Surgery", "match": 92 },
+      { "name": "Software Engineering", "match": 88 },
+      { "name": "Law", "match": 84 },
+      { "name": "Data Science", "match": 82 }
+    ],
+    "nextSteps": ["Confirm your interests", "Review required subjects", "Check JAMB course options", "Explore recommended schools"],
+    "jambSubjectExample": ["Use of English", "Biology", "Chemistry", "Physics"]
+  },
+  "notices": {
+    "availability": "Statuses are placeholders pending product verification. Do not present planned features as live.",
+    "prediction": "Career match percentages are illustrative, not validated predictive accuracy.",
+    "admissions": "Verify JAMB and institution requirements against authoritative current data before publication."
+  }
+}

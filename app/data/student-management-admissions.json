@@ -1,0 +1,17 @@
+{
+  "sectionId": "student-management-admissions",
+  "eyebrow": "Student Management & Admissions",
+  "headline": [
+    { "text": "From Admission to Graduation, Manage " },
+    { "text": "Every Student Journey", "highlight": true }
+  ],
+  "description": "Handle student applications, admissions, registration, profiles and academic progression — all in one place.",
+  "features": [
+    { "id": "student-applications", "title": "Student Applications", "description": "Receive and manage admission applications online or in school.", "tone": "green", "icon": "user-round-plus" },
+    { "id": "registration-profiles", "title": "Registration & Profiles", "description": "Create complete student records with academic and personal details.", "tone": "yellow", "icon": "contact-round" },
+    { "id": "class-placement-promotion", "title": "Class Placement & Promotion", "description": "Assign students to classes and promote them each term/session.", "tone": "blue", "icon": "graduation-cap" },
+    { "id": "academic-history", "title": "Academic History", "description": "Keep a continuous record of each student's academic performance.", "tone": "purple", "icon": "history" },
+    { "id": "guardian-records", "title": "Guardian Records", "description": "Manage parent/guardian information and emergency contacts.", "tone": "purple", "icon": "users-round" },
+    { "id": "bulk-data-import", "title": "Bulk Data Import", "description": "Quickly import existing student data from spreadsheets (e.g. Excel/CSV).", "tone": "green", "icon": "cloud-upload" }
+  ]
+}

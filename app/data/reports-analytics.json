@@ -1,0 +1,30 @@
+{
+  "sectionId": "PUB-010-09",
+  "eyebrow": "Reports, Analytics & Insights",
+  "headline": { "prefix": "Turn School Data into Actionable Insights for", "emphasis": "Better Decisions" },
+  "description": "Get real-time reports and clear analytics across academics, attendance, finance and school operations.",
+  "features": [
+    { "id": "comprehensive-reports", "title": "Comprehensive Reports", "description": "Generate academic, attendance, fees, staff and operational reports instantly.", "icon": "chart-no-axes-column", "tone": "green" },
+    { "id": "performance-analytics", "title": "Performance Analytics", "description": "Track trends, compare results and identify areas for improvement.", "icon": "trending-up", "tone": "amber" },
+    { "id": "academic-insights", "title": "Academic Insights", "description": "Analyze class, subject and student performance with visual summaries.", "icon": "chart-pie", "tone": "blue" },
+    { "id": "attendance-analytics", "title": "Attendance Analytics", "description": "Monitor attendance patterns by student, class and term.", "icon": "users", "tone": "purple" },
+    { "id": "financial-insights", "title": "Financial Insights", "description": "View collections, outstanding fees, income and expense summaries.", "icon": "coins", "tone": "purple" },
+    { "id": "export-share", "title": "Export & Share", "description": "Download reports (PDF, Excel, CSV) and share with key stakeholders.", "icon": "download", "tone": "green" }
+  ],
+  "dashboardDemo": {
+    "label": "Illustrative sample data — not live school metrics",
+    "academicYear": "2026/2027",
+    "term": "Term 1",
+    "metrics": [
+      { "label": "Students", "value": "1,248" },
+      { "label": "Avg. Score", "value": "87%" },
+      { "label": "Attendance", "value": "95%" },
+      { "label": "Total Collections", "value": "₦24,500,000" }
+    ],
+    "academicPerformance": [62, 78, 66, 72, 82],
+    "feeCollection": [6, 10, 12, 16, 19, 23],
+    "attendance": { "present": 95, "absent": 4, "excused": 1 },
+    "quickReports": ["Academic Report", "Attendance Report", "Fees Report"]
+  },
+  "availabilityNotice": "Confirm analytics scope, export formats and report sharing against actual implemented features before publishing."
+}

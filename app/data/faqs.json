@@ -1,0 +1,61 @@
+{
+  "section": "PUB-009",
+  "eyebrow": "Frequently Asked Questions",
+  "heading": "Got Questions? We’ve Got",
+  "headingHighlight": "Answers.",
+  "subtitle": "Find quick answers to common questions about Clicks Smart Schools.",
+  "version": "1.1",
+  "contentStatus": "Proposed answers; verify against implemented features and policies before publishing.",
+  "initiallyOpen": 0,
+  "items": [
+    {
+      "id": "faq-01",
+      "question": "Who is Clicks Smart Schools for?",
+      "answer": "Clicks Smart Schools is designed for primary and secondary schools, including proprietors, school administrators, teachers, students, parents or guardians, bursars and other school staff.",
+      "icon": "♟",
+      "tone": "green"
+    },
+    {
+      "id": "faq-02",
+      "question": "How long does it take to set up my school?",
+      "answer": "You can begin by creating a school account and entering your school details. The total setup time depends on your school size, configuration and the amount of existing data to import. No fixed completion time is guaranteed.",
+      "icon": "◷",
+      "tone": "blue"
+    },
+    {
+      "id": "faq-03",
+      "question": "What roles are available on the platform?",
+      "answer": "The platform is designed for school proprietors and administrators, academic heads, teachers, bursars, parents or guardians, students and ICT or administrative staff. Permissions depend on each role and your school’s configuration.",
+      "icon": "▱",
+      "tone": "purple"
+    },
+    {
+      "id": "faq-04",
+      "question": "How is our school data kept private and secure?",
+      "answer": "The platform is designed to separate each school’s records and apply role-based access controls. Specific encryption, hosting, retention, backup and privacy commitments should be confirmed in the published privacy policy and production security documentation.",
+      "icon": "◇",
+      "tone": "green"
+    },
+    {
+      "id": "faq-05",
+      "question": "What are the fees and payment support options?",
+      "answer": "Schools can manage fee structures, invoices and payment records. Available online payment methods, processing charges and subscription pricing depend on the configured integrations and published plans; confirm these before going live.",
+      "icon": "▣",
+      "tone": "blue"
+    },
+    {
+      "id": "faq-06",
+      "question": "Can parents/guardians access the platform?",
+      "answer": "Yes. The planned parent or guardian portal lets authorized guardians view relevant school updates, student academic information and fee records, subject to their school’s permissions and enabled features.",
+      "icon": "♟",
+      "tone": "orange"
+    },
+    {
+      "id": "faq-07",
+      "question": "Can we import our existing school data?",
+      "answer": "The platform is designed to support onboarding existing records through supported import templates or assisted data entry. Import formats, validation rules and migration support should be confirmed with the implementation team.",
+      "icon": "⇧",
+      "tone": "purple"
+    }
+  ]
+}

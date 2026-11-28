@@ -1,0 +1,30 @@
+{
+  "sectionId": "PUB-010-05",
+  "eyebrow": "School Fees & Financial Management",
+  "headline": { "before": "Simplify School Finances with a Secure and ", "highlight": "Transparent System" },
+  "description": "Manage school fees, invoicing, receipts and financial reports with accuracy, control and transparency.",
+  "features": [
+    { "id": "fees-invoicing", "title": "Fees & Invoicing", "description": "Create fee structures, generate invoices and manage payments per student.", "icon": "credit-card", "tone": "green" },
+    { "id": "payments-receipts", "title": "Payments & Receipts", "description": "Record payments and issue digital receipts instantly.", "icon": "receipt", "tone": "yellow" },
+    { "id": "plans-discounts", "title": "Fee Plans & Discounts", "description": "Set up flexible fee plans (e.g. termly, installment) and manage discounts or waivers.", "icon": "layers", "tone": "blue" },
+    { "id": "reminders", "title": "Payment Reminders", "description": "Send automated reminders to parents via SMS, WhatsApp or email.", "icon": "bell", "tone": "purple" },
+    { "id": "reports", "title": "Financial Reports", "description": "Track collections, outstanding fees and income summaries in real time.", "icon": "chart", "tone": "purple" },
+    { "id": "access-controls", "title": "Access & Controls", "description": "Define finance roles (e.g. Bursar, Accountant) with secure and auditable access.", "icon": "shield", "tone": "green" }
+  ],
+  "demoDashboard": {
+    "academicSession": "2026/2027",
+    "term": "Term 1",
+    "stats": [
+      { "label": "Total Billed", "value": "₦24,500,000" },
+      { "label": "Total Received", "value": "₦20,750,000" },
+      { "label": "Outstanding", "value": "₦3,750,000" },
+      { "label": "Collection Rate", "value": "85%" }
+    ],
+    "recentPayments": [
+      { "name": "Okafor, Grace", "amount": "₦120,000" },
+      { "name": "Adebayo, Daniel", "amount": "₦150,000" },
+      { "name": "Ibrahim, Musa", "amount": "₦120,000" }
+    ]
+  },
+  "disclaimer": "All dashboard figures and names are illustrative. Verify availability of online payments, automated reminders, waivers, and audit logs against the live product before publishing."
+}
