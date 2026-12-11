@@ -242,7 +242,6 @@ export default function RoleEditorScreen({ roleId = null }) {
                 </div>
                 <header className="roles-header">
                     <div>
-                        <p className="adm002-eyebrow">{schoolName}</p>
                         <h1>
                             {editing
                                 ? "Edit Custom Role"

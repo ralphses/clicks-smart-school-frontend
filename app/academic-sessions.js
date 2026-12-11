@@ -61,7 +61,7 @@ export default function AcademicSessions() {
   const items = Array.isArray(data.items) ? data.items : [];
   const meta = data.meta || { current_page: 1, last_page: 1, total: 0 };
   const metrics = data.metrics || {};
-  const canManage = items.some((item) => item.available_actions?.edit || item.available_actions?.activate || item.available_actions?.close) || state.capabilities.some((capability) => (typeof capability === 'string' ? capability : capability.key) === 'academic.sessions.manage');
+  const canManage = state.capabilities.some((capability) => (typeof capability === 'string' ? capability : capability.key) === 'academic.sessions.manage');
 
   async function transition(session, target) {
     if (busyId) return;

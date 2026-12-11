@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import content from './data/setup-center.json';
 import { authenticatedRequest, beginContextRequest, getAuthContext, logoutBrowserSession, publishContextChange, requireAccessToken, resolveSchoolContext, SessionExpiredError, subscribeToContextChanges } from './auth-client';
+import SessionExpiryOverlay from './session-expiry-overlay';
 
 const taskMap = {
   profile: { backendKeys: ['school_details'], route: '/dashboard/setup/profile' },
@@ -344,6 +345,7 @@ export function WorkspaceShell({ children, schoolName, userName, progressLabel, 
       </header>
       {switchError && <p className="css-auth-workspace__switch-error" role="alert">{switchError}</p>}
       {children}
+      <SessionExpiryOverlay />
       {personalMode && <nav className="css-auth-workspace__mobile-nav" aria-label="Mobile personal navigation"><Link href="/dashboard" className={activeItem === 'Home' ? 'is-active' : ''}><span aria-hidden="true">⌂</span>Dashboard</Link><Link href="/dashboard/schools" className={activeItem === 'My Schools' ? 'is-active' : ''}><span aria-hidden="true">▦</span>My Schools</Link><Link href="/dashboard?join=1" onClick={onJoinSchool ? (event) => { event.preventDefault(); onJoinSchool(); } : undefined}><span aria-hidden="true">＋</span>Join</Link><Link href="/dashboard/requests" className={activeItem === 'Requests' ? 'is-active' : ''}><span aria-hidden="true">◷</span>Requests</Link><Link href="/dashboard/profile" className={activeItem === 'Profile' ? 'is-active' : ''}><span aria-hidden="true">♙</span>Profile</Link></nav>}
     </div>
   </div>;

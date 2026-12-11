@@ -135,7 +135,7 @@ export default function OnboardingReview() {
 
   if (state.status === 'loading') return shell(<main className="css-review-state" aria-busy="true"><p>Loading your setup review…</p></main>);
   if (state.status === 'error') return shell(<main className="css-review-state" role="alert"><p>{state.message}</p><button type="button" onClick={() => void load()}>Try again</button></main>);
-  if (review?.completed) return shell(<main className="css-review-page" aria-labelledby="css-review-title"><section className="css-review-success"><div className="css-review-success__icon" aria-hidden="true">✓</div><h1 id="css-review-title">School Setup Completed!</h1><p>Your school setup has been finalized. You can now continue in the admin workspace.</p><button type="button" className="css-review-primary" onClick={() => router.replace('/dashboard/workspace')}>Go to Admin Workspace <span aria-hidden="true">→</span></button></section></main>);
+  if (review?.completed) return shell(<main className="css-review-page" aria-labelledby="css-review-title"><section className="css-review-success"><h1 id="css-review-title">School Setup Completed!</h1><p>Your school setup has been finalized. You can now continue in the admin workspace.</p><button type="button" className="css-review-primary" onClick={() => router.replace('/dashboard/workspace')}>Go to Admin Workspace <span aria-hidden="true">→</span></button></section></main>);
 
   return shell(<main className="css-review-page" aria-labelledby="css-review-title">
     <div className="css-review-breadcrumb"><button type="button" onClick={() => router.push('/dashboard/setup')}>← Setup Center</button><span aria-hidden="true">›</span><strong>Review &amp; Complete</strong></div>

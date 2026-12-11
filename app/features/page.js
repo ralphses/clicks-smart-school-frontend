@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import AcademicManagement from '../academic-management';
+import AcademicManagementMarketing from '../academic-management-marketing';
 import AttendanceOperations from '../attendance-operations';
 import FinancialManagement from '../financial-management';
 import ParentEngagement from '../parent-engagement';
@@ -28,7 +28,7 @@ export default function FeaturesPage() {
           <h1 id="features-page-title">Features</h1>
           <nav aria-label="Breadcrumb"><Link href="/">Home</Link><b aria-hidden="true">→</b><strong>Features</strong></nav>
         </section>
-        <AcademicManagement />
+        <AcademicManagementMarketing />
         <StudentManagementAdmissions />
         <AttendanceOperations />
         <FinancialManagement />

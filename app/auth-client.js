@@ -3,14 +3,24 @@
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8000/api/v1';
 const REQUEST_TIMEOUT_MS = 15000;
 let accessToken = '';
+let accessTokenExpiresAt = 0;
 let refreshPromise = null;
 let logoutPromise = null;
+let authGeneration = 0;
 let contextGeneration = 0;
 let contextChannel = null;
 let contextStorageListenerBound = false;
 let lastContextEventAt = 0;
 const contextListeners = new Set();
 const CONTEXT_EVENT_KEY = 'clicks:school-context-change';
+let authChannel = null;
+let authStorageListenerBound = false;
+const authListeners = new Set();
+const seenAuthEvents = new Set();
+const AUTH_EVENT_KEY = 'clicks:auth-session-event';
+const AUTH_CHANNEL_NAME = 'clicks:auth-session';
+const AUTH_REFRESH_LOCK_KEY = 'clicks:auth-refresh-lock';
+const TAB_ID = typeof window !== 'undefined' ? `${Date.now()}-${Math.random().toString(36).slice(2)}` : 'server';
 
 export class SessionExpiredError extends Error {
   constructor() {
@@ -19,20 +29,95 @@ export class SessionExpiredError extends Error {
   }
 }
 
-export function setAccessToken(token) {
+function decodeTokenExpiry(token) {
+  if (typeof token !== 'string') return 0;
+  const parts = token.split('.');
+  if (parts.length !== 3) return 0;
+  try {
+    const payload = JSON.parse(atob(parts[1].replace(/-/g, '+').replace(/_/g, '/').padEnd(Math.ceil(parts[1].length / 4) * 4, '=')));
+    return Number.isFinite(payload?.exp) ? Number(payload.exp) * 1000 : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function expiryForToken(token, expiresIn) {
+  const jwtExpiry = decodeTokenExpiry(token);
+  if (jwtExpiry > 0) return jwtExpiry;
+  const seconds = Number(expiresIn);
+  return Number.isFinite(seconds) && seconds > 0 ? Date.now() + (seconds * 1000) : 0;
+}
+
+function notifyAuthListeners(payload) {
+  authListeners.forEach((listener) => listener(payload));
+}
+
+function deliverAuthEvent(payload) {
+  if (!payload?.id || seenAuthEvents.has(payload.id)) return;
+  seenAuthEvents.add(payload.id);
+  if (seenAuthEvents.size > 100) seenAuthEvents.delete(seenAuthEvents.values().next().value);
+  if (payload.type === 'logout') {
+    clearClientSession({ broadcast: false, reason: payload.reason || 'remote_logout' });
+    return;
+  }
+  notifyAuthListeners(payload);
+}
+
+function ensureAuthChannel() {
+  if (typeof window === 'undefined') return null;
+  if (authChannel) return authChannel;
+  if ('BroadcastChannel' in window) {
+    authChannel = new BroadcastChannel(AUTH_CHANNEL_NAME);
+    authChannel.addEventListener('message', (event) => deliverAuthEvent(event.data));
+  }
+  if (!authStorageListenerBound) {
+    authStorageListenerBound = true;
+    window.addEventListener('storage', (event) => {
+      if (event.key !== AUTH_EVENT_KEY || !event.newValue) return;
+      try { deliverAuthEvent(JSON.parse(event.newValue)); } catch { /* Ignore malformed notifications. */ }
+    });
+  }
+  return authChannel;
+}
+
+function publishAuthEvent(type, data = {}) {
+  if (typeof window === 'undefined') return;
+  const payload = { ...data, id: `${TAB_ID}-${Date.now()}-${Math.random().toString(36).slice(2)}`, type, at: Date.now() };
+  ensureAuthChannel()?.postMessage(payload);
+  try { window.localStorage.setItem(AUTH_EVENT_KEY, JSON.stringify(payload)); } catch { /* BroadcastChannel may still be available. */ }
+}
+
+export function subscribeToAuthEvents(listener) {
+  ensureAuthChannel();
+  authListeners.add(listener);
+  return () => authListeners.delete(listener);
+}
+
+export function getAccessTokenExpiry() {
+  return accessTokenExpiresAt;
+}
+
+export function setAccessToken(token, expiresIn) {
   accessToken = typeof token === 'string' ? token : '';
+  accessTokenExpiresAt = accessToken ? expiryForToken(accessToken, expiresIn) : 0;
+  authGeneration += 1;
+  notifyAuthListeners({ type: 'token-updated', expiresAt: accessTokenExpiresAt });
 }
 
 export function getAccessToken() {
   return accessToken;
 }
 
-export function clearClientSession() {
+export function clearClientSession({ broadcast = false, reason = 'logout' } = {}) {
   accessToken = '';
+  accessTokenExpiresAt = 0;
+  authGeneration += 1;
   contextGeneration += 1;
   if (typeof window !== 'undefined') {
     window.sessionStorage.removeItem('clicks:onb003:handoff');
   }
+  notifyAuthListeners({ type: 'logout', reason });
+  if (broadcast) publishAuthEvent('logout', { reason });
 }
 
 export function getContextGeneration() {
@@ -149,20 +234,60 @@ export async function authenticatedRequest(path, accessToken, options = {}) {
   return response;
 }
 
-export async function refreshBrowserSession() {
+const delay = (milliseconds) => new Promise((resolve) => window.setTimeout(resolve, milliseconds));
+
+async function withRefreshLease(operation) {
+  if (typeof window === 'undefined') return operation();
+  if (navigator.locks?.request) {
+    return navigator.locks.request('clicks-auth-refresh', () => operation());
+  }
+
+  let leaseOwner = false;
+  const leaseUntil = () => Date.now() + 8000;
+  for (let attempt = 0; attempt < 160; attempt += 1) {
+    try {
+      const current = JSON.parse(window.localStorage.getItem(AUTH_REFRESH_LOCK_KEY) || 'null');
+      if (!current || Number(current.until) <= Date.now() || current.owner === TAB_ID) {
+        const lease = { owner: TAB_ID, until: leaseUntil() };
+        window.localStorage.setItem(AUTH_REFRESH_LOCK_KEY, JSON.stringify(lease));
+        leaseOwner = JSON.parse(window.localStorage.getItem(AUTH_REFRESH_LOCK_KEY) || '{}').owner === TAB_ID;
+      }
+    } catch {
+      return operation();
+    }
+    if (leaseOwner) break;
+    await delay(100);
+  }
+  if (!leaseOwner) return new Response(null, { status: 409, statusText: 'Refresh coordination unavailable' });
+  try {
+    return await operation();
+  } finally {
+    try {
+      const current = JSON.parse(window.localStorage.getItem(AUTH_REFRESH_LOCK_KEY) || 'null');
+      if (current?.owner === TAB_ID) window.localStorage.removeItem(AUTH_REFRESH_LOCK_KEY);
+    } catch { /* Storage may be unavailable or revoked. */ }
+  }
+}
+
+export async function refreshBrowserSession({ broadcast = true } = {}) {
   if (refreshPromise) return refreshPromise;
-  refreshPromise = (async () => {
+  const requestGeneration = authGeneration;
+  refreshPromise = withRefreshLease(async () => {
     const response = await apiRequest('/auth/refresh', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'X-XSRF-TOKEN': xsrfToken() },
       body: JSON.stringify({ client: 'browser' }),
     });
-    if (response.ok) {
-      const payload = await response.clone().json().catch(() => ({}));
-      setAccessToken(payload?.data?.access_token || '');
-    }
+    if (!response.ok) return response;
+    const payload = await response.clone().json().catch(() => ({}));
+    const nextToken = payload?.data?.access_token;
+    if (authGeneration !== requestGeneration || typeof nextToken !== 'string' || !nextToken) return response;
+    const nextExpiry = expiryForToken(nextToken, payload?.data?.expires_in);
+    if (!nextExpiry || nextExpiry <= Date.now()) return response;
+    setAccessToken(nextToken, payload?.data?.expires_in);
+    if (broadcast) publishAuthEvent('refresh-committed', { expiresAt: nextExpiry });
     return response;
-  })().finally(() => {
+  }).finally(() => {
     refreshPromise = null;
   });
   return refreshPromise;
@@ -233,7 +358,7 @@ export async function logoutBrowserSession(token = getAccessToken()) {
     } catch {
       // Session cleanup remains local even when the server session is already invalid.
     } finally {
-      clearClientSession();
+      clearClientSession({ broadcast: true, reason: 'logout' });
     }
   })().finally(() => {
     logoutPromise = null;
