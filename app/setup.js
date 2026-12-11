@@ -94,7 +94,7 @@ const workspaceNavigation = [
   { label: 'Roles & Permissions', icon: '◇', setupRoute: null, workspaceRoute: '/dashboard/staff/roles', permission: 'staff.read' },
   { label: 'Departments', icon: '▦', setupRoute: null, workspaceRoute: '/dashboard/departments', permission: 'school.departments.read' },
   { label: 'Audit Logs', icon: '◷', setupRoute: null, workspaceRoute: '/dashboard/audit-logs', permission: 'operations.audit.read' },
-  { label: 'Academic Management', icon: '▤', setupRoute: '/dashboard/setup/classes', workspaceRoute: '/dashboard/academic', permission: ['academic.sessions.read', 'academic.class-arms.read', 'academic.subjects.read', 'academic.assignments.read', 'students.read'] },
+  { label: 'Academic Management', icon: '▤', setupRoute: '/dashboard/setup/classes', workspaceRoute: '/dashboard/academic', permission: ['academic.sessions.read', 'academic.class-arms.read', 'academic.subjects.read', 'academic.assignments.read', 'academic.calendar.read', 'students.read'] },
   { label: 'Students', icon: '♙', setupRoute: '/dashboard/setup/classes', workspaceRoute: null, permission: 'students.read' },
   { label: 'Examination & Results', icon: '▣', setupRoute: '/dashboard/setup/assessments', workspaceRoute: null, permission: 'academic.assessment-components.read' },
   { label: 'Fees & Payments', icon: '◈', setupRoute: '/dashboard/fees', workspaceRoute: '/dashboard/fees', permission: 'finance.records.read' },

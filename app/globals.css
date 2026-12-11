@@ -3373,3 +3373,187 @@ body.css-modal-open { overflow: hidden; }
 @media (max-width: 620px) { .css-session-expiry__dialog { padding: 28px 20px 22px; border-radius: 20px; }.css-session-expiry__clock { width: 76px; height: 76px; }.css-session-expiry__clock svg { width: 56px; height: 56px; }.css-session-expiry__dialog h2 { font-size: 26px; }.css-session-expiry__dialog p { font-size: 15px; }.css-session-expiry__countdown span { min-width: 76px; min-height: 60px; font-size: 35px; } }
 @media (max-width: 360px) { .css-session-expiry__backdrop { padding: 12px; }.css-session-expiry__dialog { padding-inline: 14px; }.css-session-expiry__actions { grid-template-columns: 1fr; }.css-session-expiry__actions button { width: 100%; }.css-session-expiry__countdown span { min-width: 70px; } }
 @media (prefers-reduced-motion: reduce) { .css-session-expiry__backdrop *, .css-session-expiry__backdrop *::before, .css-session-expiry__backdrop *::after { transition: none!important; animation: none!important; } }
+
+.css-academic-calendar { zoom: .9; padding: 34px 4.5% 80px; color: #081a56; }
+.css-academic-dashboard__calendar-link { display: flex; justify-content: flex-end; margin-bottom: 12px; }.css-academic-dashboard__calendar-link a { color: #078d37; font-weight: 700; }
+.css-academic-calendar__breadcrumb { display: flex; gap: 14px; align-items: center; font-weight: 700; margin-bottom: 28px; color: #069b3e; }
+.css-academic-calendar__breadcrumb strong { color: #526b9b; }
+.css-academic-calendar__hero { border: 1px solid #d3e0f4; background: linear-gradient(105deg, #f7fbff, #effdf3); padding: 48px 6%; margin-bottom: 28px; }
+.css-academic-calendar__hero h1 { margin: 0; font-size: clamp(36px, 4vw, 62px); letter-spacing: -0.05em; }
+.css-academic-calendar__hero p { margin: 10px 0 0; font-size: 20px; color: #59719f; }
+.css-academic-calendar__controls { display: flex; gap: 18px; align-items: end; flex-wrap: wrap; margin-bottom: 24px; }
+.css-academic-calendar__controls label { display: grid; gap: 7px; min-width: 230px; color: #59719f; font-weight: 700; }
+.css-academic-calendar select, .css-academic-calendar input { border: 1px solid #c8d9f3; border-radius: 14px; padding: 15px 18px; background: #fff; color: #081a56; font: inherit; }
+.css-academic-calendar button { border: 1px solid #c8d9f3; border-radius: 12px; padding: 13px 18px; color: #081a56; background: #fff; font-weight: 700; cursor: pointer; }
+.css-academic-calendar__controls > button, .css-academic-calendar__dialog footer button:last-child { border-color: #08a53e; color: #fff; background: #08a53e; }
+.css-academic-calendar__toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.css-academic-calendar__toolbar h2 { margin: 0; font-size: 24px; }
+.css-academic-calendar__views { display: flex; gap: 8px; }.css-academic-calendar__views .is-active { background: #e7f7eb; border-color: #08a53e; color: #078d37; }
+.css-academic-calendar__grid, .css-academic-calendar__agenda { min-height: 320px; border: 1px solid #d3e0f4; border-radius: 20px; background: #fff; padding: 20px; }
+.css-academic-calendar__grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }.css-academic-calendar__grid article { min-height: 100px; border: 1px solid #e3ebf8; border-radius: 10px; padding: 12px; display: grid; align-content: start; gap: 8px; }.css-academic-calendar__grid article strong { color: #078d37; }.css-academic-calendar__grid article span, .css-academic-calendar__agenda span { color: #59719f; font-size: 13px; }
+.css-academic-calendar__agenda article { display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #e3ebf8; }.css-academic-calendar__agenda time { min-width: 120px; color: #59719f; }
+.css-academic-calendar__backdrop { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 20px; background: rgb(4 20 65 / 60%); }.css-academic-calendar__dialog { width: min(540px, 100%); display: grid; gap: 16px; padding: 30px; border-radius: 22px; background: #fff; }.css-academic-calendar__dialog label { display: grid; gap: 7px; font-weight: 700; }.css-academic-calendar__dialog footer { display: flex; justify-content: end; gap: 12px; margin-top: 10px; }
+@media (max-width: 700px) { .css-academic-calendar { padding: 24px 16px 60px; }.css-academic-calendar__hero { padding: 32px 24px; }.css-academic-calendar__hero p { font-size: 16px; }.css-academic-calendar__controls label, .css-academic-calendar__controls > button { width: 100%; }.css-academic-calendar__toolbar { align-items: flex-start; flex-wrap: wrap; }.css-academic-calendar__grid { grid-template-columns: 1fr; }.css-academic-calendar__grid article { min-height: 70px; }.css-academic-calendar__agenda article { display: grid; gap: 6px; }.css-academic-calendar__dialog footer button { flex: 1; } }
+
+/* ACD-010 approved calendar workspace: desktop two-column calendar and mobile stack. */
+.css-academic-calendar { zoom: 1; max-width: 1440px; margin: 0 auto; padding: 36px 4.5% 78px; color: #081a56; }
+.css-academic-calendar__breadcrumb { display: flex; align-items: center; gap: 13px; margin-bottom: 26px; color: #079b3e; font-size: 16px; font-weight: 700; }
+.css-academic-calendar__breadcrumb strong { color: #081a56; }
+.css-academic-calendar__hero { position: relative; display: flex; align-items: center; gap: 18px; min-height: 154px; overflow: hidden; margin-bottom: 28px; padding: 30px 42px; border: 1px solid #d6e2f2; background: linear-gradient(105deg, #f8fbff, #effdf3); }
+.css-academic-calendar__hero-icon { display: grid; flex: 0 0 68px; width: 68px; height: 68px; place-items: center; border: 1px solid #c9edda; border-radius: 18px; color: #08a53e; background: #e8faed; font-size: 37px; }
+.css-academic-calendar__hero h1 { position: relative; z-index: 1; margin: 0; font-size: clamp(38px, 4vw, 58px); letter-spacing: -.055em; }
+.css-academic-calendar__hero p { position: relative; z-index: 1; margin: 7px 0 0; color: #506b9c; font-size: 18px; }
+.css-academic-calendar__hero-art { position: absolute; right: 8%; bottom: -22px; width: 230px; height: 145px; transform: rotate(-3deg); }
+.css-academic-calendar__hero-art .calendar-sheet { position: absolute; right: 54px; top: 0; display: grid; width: 92px; height: 99px; place-items: center; border: 7px solid #1880e9; border-radius: 9px; color: #1880e9; background: #fff; box-shadow: inset 0 20px #d8f1df; font-size: 42px; }
+.css-academic-calendar__hero-art .calendar-book { position: absolute; right: 0; bottom: 5px; width: 113px; height: 25px; border-radius: 5px; transform: skew(-18deg); }
+.css-academic-calendar__hero-art .calendar-book--one { background: #f5bd24; bottom: 11px; }
+.css-academic-calendar__hero-art .calendar-book--two { right: 12px; bottom: 35px; background: #0d8d3c; }
+.css-academic-calendar__controls { display: grid; grid-template-columns: minmax(260px, 1.35fr) minmax(200px, .8fr) auto; align-items: end; gap: 28px; margin-bottom: 26px; }
+.css-academic-calendar__controls label { display: grid; gap: 8px; color: #081a56; font-size: 14px; font-weight: 800; }
+.css-academic-calendar__controls select { width: 100%; min-height: 48px; padding: 0 18px; border: 1px solid #c9daf3; border-radius: 11px; color: #081a56; background: #fff; font: inherit; font-weight: 700; }
+.css-academic-calendar__controls > button { min-height: 48px; padding: 0 24px; border: 0; border-radius: 10px; color: #fff; background: #08a53e; font: inherit; font-weight: 800; white-space: nowrap; }
+.css-academic-calendar__tabs { display: flex; gap: 28px; border-bottom: 1px solid #d5e1f3; margin-bottom: 16px; }
+.css-academic-calendar__tabs button { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; padding: 0 16px; border: 0; border-bottom: 3px solid transparent; color: #081a56; background: transparent; font: inherit; font-weight: 800; cursor: pointer; }
+.css-academic-calendar__tabs button span { color: #08a53e; font-size: 21px; }
+.css-academic-calendar__tabs button.is-active { border-bottom-color: #08a53e; color: #08a53e; }
+.css-academic-calendar__workspace { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(300px, .8fr); gap: 14px; }
+.css-academic-calendar__calendar-panel, .css-academic-calendar__day-card, .css-academic-calendar__upcoming { border: 1px solid #d5e2f5; border-radius: 18px; background: #fff; box-shadow: 0 9px 20px rgb(29 71 127 / 5%); }
+.css-academic-calendar__calendar-panel { padding: 18px 20px 20px; }
+.css-academic-calendar__calendar-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; margin-bottom: 12px; }
+.css-academic-calendar__calendar-head > div { display: flex; gap: 10px; }
+.css-academic-calendar__calendar-head h2 { margin: 0; font-size: 20px; text-align: center; }
+.css-academic-calendar__calendar-head button { width: 34px; height: 34px; border: 1px solid #d0dff3; border-radius: 8px; color: #081a56; background: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+.css-academic-calendar__calendar-head .css-academic-calendar__today { justify-self: end; width: auto; padding: 0 15px; font-size: 14px; font-weight: 800; }
+.css-academic-calendar__weekdays, .css-academic-calendar__month-grid { display: grid; grid-template-columns: repeat(7, 1fr); }
+.css-academic-calendar__weekdays { color: #081a56; font-size: 12px; font-weight: 800; text-align: center; }
+.css-academic-calendar__month-grid { overflow: hidden; border: 1px solid #e0e9f7; border-radius: 8px; margin-top: 8px; }
+.css-academic-calendar__day { position: relative; display: flex; min-height: 72px; flex-direction: column; align-items: flex-start; gap: 4px; padding: 9px 8px; border: 0; border-right: 1px solid #e4ebf6; border-bottom: 1px solid #e4ebf6; color: #081a56; background: #fff; text-align: left; cursor: pointer; }
+.css-academic-calendar__day:nth-child(7n) { border-right: 0; }.css-academic-calendar__day:nth-last-child(-n+7) { border-bottom: 0; }
+.css-academic-calendar__day strong { font-size: 13px; }.css-academic-calendar__day.is-outside { color: #a6b4cb; background: #fbfcfe; }.css-academic-calendar__day.is-selected { background: #08a53e; color: #fff; }.css-academic-calendar__day.is-selected .css-academic-calendar__event-dot { color: #fff; background: rgb(255 255 255 / 22%); }
+.css-academic-calendar__event-dot { display: block; max-width: 100%; overflow: hidden; padding: 3px 6px; border-radius: 10px; color: #081a56; background: #eadcff; font-size: 10px; font-weight: 700; line-height: 1.1; text-overflow: ellipsis; white-space: nowrap; }
+.css-academic-calendar__event-dot::before { content: '• '; }.css-academic-calendar__event-dot.is-blue { background: #dbeaff; }.css-academic-calendar__event-dot.is-yellow { background: #fff0b5; }.css-academic-calendar__event-dot.is-pink { background: #ffd9e8; }.css-academic-calendar__event-dot.is-purple { background: #eadcff; }
+.css-academic-calendar__sidebar { display: grid; align-content: start; gap: 14px; }.css-academic-calendar__day-card, .css-academic-calendar__upcoming { padding: 17px; }.css-academic-calendar__day-card h2, .css-academic-calendar__upcoming h2 { margin: 0 0 14px; font-size: 16px; }.css-academic-calendar__day-card h2:first-letter, .css-academic-calendar__upcoming h2:first-letter { color: #08a53e; }
+.css-academic-calendar__no-events { display: grid; min-height: 142px; place-items: center; border-radius: 12px; color: #526b9b; background: #f4f7fc; text-align: center; }.css-academic-calendar__no-events span { color: #526b9b; font-size: 34px; }.css-academic-calendar__no-events p { margin: 0; font-size: 14px; line-height: 1.35; }
+.css-academic-calendar__day-card article, .css-academic-calendar__upcoming article { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid #edf1f8; }.css-academic-calendar__day-card article:last-child, .css-academic-calendar__upcoming article:last-child { border-bottom: 0; }.css-academic-calendar__day-card article strong, .css-academic-calendar__upcoming article strong { display: block; font-size: 13px; }.css-academic-calendar__day-card small, .css-academic-calendar__upcoming small { display: block; margin-top: 3px; color: #647aa2; font-size: 11px; }
+.css-academic-calendar__upcoming header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }.css-academic-calendar__upcoming header button { border: 0; color: #078d37; background: transparent; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer; }.css-academic-calendar__upcoming time { min-width: 44px; color: #081a56; font-size: 11px; font-weight: 800; }.css-academic-calendar__muted { color: #647aa2; font-size: 13px; }
+.css-academic-calendar__list-view { min-height: 320px; }.css-academic-calendar__list-view article { display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid #e3ebf8; }.css-academic-calendar__list-view time { min-width: 120px; color: #59719f; }.css-academic-calendar__list-view span { display: block; margin-top: 5px; color: #59719f; font-size: 13px; }
+@media (max-width: 900px) { .css-academic-calendar__hero-art { right: 2%; transform: scale(.8) rotate(-3deg); transform-origin: right bottom; }.css-academic-calendar__controls { grid-template-columns: 1fr 1fr; }.css-academic-calendar__controls > button { grid-column: 1 / -1; justify-self: start; }.css-academic-calendar__workspace { grid-template-columns: 1fr; }.css-academic-calendar__sidebar { grid-template-columns: 1fr 1fr; }.css-academic-calendar__upcoming { align-self: start; } }
+@media (max-width: 600px) { .css-academic-calendar { padding: 22px 16px 52px; }.css-academic-calendar__breadcrumb { gap: 8px; margin-bottom: 17px; font-size: 12px; }.css-academic-calendar__hero { min-height: 126px; gap: 10px; margin-bottom: 20px; padding: 22px 16px; }.css-academic-calendar__hero-icon { flex-basis: 44px; width: 44px; height: 44px; border-radius: 12px; font-size: 24px; }.css-academic-calendar__hero h1 { font-size: 28px; }.css-academic-calendar__hero p { max-width: 220px; font-size: 12px; line-height: 1.35; }.css-academic-calendar__hero-art { right: -17px; bottom: -7px; width: 125px; height: 88px; transform: scale(.65) rotate(-3deg); transform-origin: right bottom; }.css-academic-calendar__controls { grid-template-columns: 1fr; gap: 12px; margin-bottom: 18px; }.css-academic-calendar__controls > button { width: 100%; grid-column: auto; }.css-academic-calendar__tabs { gap: 0; justify-content: space-between; margin-bottom: 12px; }.css-academic-calendar__tabs button { flex: 1; min-height: 44px; justify-content: center; padding: 0 5px; font-size: 12px; }.css-academic-calendar__tabs button span { font-size: 17px; }.css-academic-calendar__workspace { gap: 12px; }.css-academic-calendar__calendar-panel { padding: 12px 8px; border-radius: 14px; }.css-academic-calendar__calendar-head { grid-template-columns: 1fr auto 1fr; }.css-academic-calendar__calendar-head h2 { font-size: 16px; }.css-academic-calendar__calendar-head button { width: 30px; height: 30px; }.css-academic-calendar__calendar-head .css-academic-calendar__today { padding: 0 9px; font-size: 11px; }.css-academic-calendar__weekdays { font-size: 10px; }.css-academic-calendar__day { min-height: 54px; padding: 6px 4px; }.css-academic-calendar__day strong { font-size: 11px; }.css-academic-calendar__event-dot { width: 7px; height: 7px; padding: 0; border-radius: 50%; font-size: 0; }.css-academic-calendar__event-dot::before { display: none; }.css-academic-calendar__sidebar { grid-template-columns: 1fr; }.css-academic-calendar__day-card, .css-academic-calendar__upcoming { padding: 14px; border-radius: 14px; }.css-academic-calendar__day-card h2, .css-academic-calendar__upcoming h2 { font-size: 14px; }.css-academic-calendar__dialog { padding: 22px; }.css-academic-calendar__dialog footer { display: grid; grid-template-columns: 1fr 1fr; }.css-academic-calendar__dialog footer button { flex: 1; } }
+
+/* FullCalendar is the interaction engine; the surrounding Clicks layout remains application-owned. */
+.css-academic-calendar__fullcalendar { min-width: 0; }.css-academic-calendar__fullcalendar .fc { --fc-border-color: #e0e9f7; --fc-page-bg-color: #fff; --fc-neutral-bg-color: #fbfcfe; --fc-today-bg-color: #eefaf1; --fc-event-border-color: transparent; --fc-event-bg-color: #8d38e8; color: #081a56; font-family: inherit; }.css-academic-calendar__fullcalendar .fc .fc-scrollgrid { border: 1px solid #e0e9f7; border-radius: 8px; overflow: hidden; }.css-academic-calendar__fullcalendar .fc .fc-col-header-cell-cushion { padding: 9px 4px; color: #081a56; font-size: 12px; font-weight: 800; text-decoration: none; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-number { padding: 8px; color: #081a56; font-size: 13px; font-weight: 700; text-decoration: none; }.css-academic-calendar__fullcalendar .fc .fc-day-other .fc-daygrid-day-number { color: #a6b4cb; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { min-height: 72px; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-day.fc-day-today { background: #eefaf1; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-day.fc-day-today .fc-daygrid-day-number { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; min-height: 28px; border-radius: 50%; color: #fff; background: #08a53e; }.css-academic-calendar__fullcalendar .fc .fc-event { border: 0; border-radius: 10px; background: transparent; box-shadow: none; }.css-academic-calendar__fullcalendar .fc .fc-event-main { padding: 0; overflow: hidden; }.css-academic-calendar__fullcalendar .fc .css-academic-calendar__event-dot { width: auto; margin: 0 4px 3px; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-more-link { color: #078d37; font-size: 10px; font-weight: 800; }.css-academic-calendar__fullcalendar .fc .fc-timegrid-slot-label-cushion, .css-academic-calendar__fullcalendar .fc .fc-list-day-text, .css-academic-calendar__fullcalendar .fc .fc-list-day-side-text { color: #59719f; }.css-academic-calendar__fullcalendar .fc .fc-list-event-title a { color: #081a56; font-weight: 700; }.css-academic-calendar__fullcalendar .fc .fc-list-event-dot { border-color: #08a53e; }.css-academic-calendar__fullcalendar .fc .fc-timegrid-event { color: #081a56; background: #eadcff; border-color: #eadcff; }.css-academic-calendar__fullcalendar .fc .fc-button-primary { border-color: #c8d9f3; color: #081a56; background: #fff; }.css-academic-calendar__fullcalendar .fc .fc-button-primary:focus, .css-academic-calendar__fullcalendar .fc .fc-button-primary:hover { border-color: #08a53e; color: #078d37; background: #e7f7eb; }
+@media (max-width: 600px) { .css-academic-calendar__fullcalendar .fc .fc-col-header-cell-cushion { padding: 7px 1px; font-size: 10px; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-number { padding: 5px 4px; font-size: 11px; }.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { min-height: 54px; }.css-academic-calendar__fullcalendar .fc .css-academic-calendar__event-dot { width: 7px; height: 7px; margin: 0 2px 3px; padding: 0; font-size: 0; }.css-academic-calendar__fullcalendar .fc .css-academic-calendar__event-dot::before { display: none; }.css-academic-calendar__fullcalendar .fc .fc-list-event-title { font-size: 12px; } }
+
+/* Match the administration heading and breadcrumb contract. */
+.css-academic-calendar { zoom: .9; }
+.css-academic-calendar .roles-breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 24px; color: #607394; font-size: 14px; font-weight: 700; }
+.css-academic-calendar .roles-breadcrumb a { color: #079c2b; text-decoration: none; }
+.css-academic-calendar .roles-breadcrumb strong { color: #0b1b4d; }
+.css-academic-calendar .roles-breadcrumb span { margin: 0 8px; color: #079c2b; }
+.css-academic-calendar__hero h1 { font-size: clamp(40px, 4vw, 58px); letter-spacing: -.04em; }
+.css-academic-calendar__hero p { color: #607394; font-size: 20px; }
+.css-academic-calendar__hero { gap: 18px; align-items: flex-start; padding: 24px 38px 24px 0; }
+.css-academic-calendar__controls > button:disabled { cursor: not-allowed; opacity: .55; }
+@media (max-width: 600px) {
+  .css-academic-calendar__hero { align-items: flex-start; padding: 17px 14px 17px 0; }
+  .css-academic-calendar { zoom: .9; }
+  .css-academic-calendar .roles-breadcrumb { gap: 7px; margin-bottom: 15px; font-size: 11px; }
+  .css-academic-calendar .roles-breadcrumb span { margin: 0 3px; }
+  .css-academic-calendar__hero h1 { font-size: 27px; }
+  .css-academic-calendar__hero p { font-size: 12px; }
+}
+
+.css-academic-calendar__form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.css-academic-calendar__dialog label { display: grid; gap: 7px; margin-top: 14px; color: #081a56; font-size: 13px; font-weight: 800; }
+.css-academic-calendar__dialog input, .css-academic-calendar__dialog select, .css-academic-calendar__dialog textarea { width: 100%; min-height: 44px; box-sizing: border-box; padding: 10px 12px; border: 1px solid #c9daf3; border-radius: 9px; color: #081a56; background: #fff; font: inherit; }
+.css-academic-calendar__dialog textarea { min-height: 92px; resize: vertical; }
+.css-academic-calendar__checkbox { display: flex !important; grid-template-columns: auto 1fr; align-items: center; gap: 9px !important; }
+.css-academic-calendar__checkbox input { width: 18px; min-height: 18px; }
+.css-academic-calendar__form-error { margin: 14px 0 0; color: #b42318; font-size: 13px; font-weight: 700; }
+.css-academic-calendar__event-row { display: flex; width: 100%; align-items: center; gap: 10px; padding: 9px 0; border: 0; border-bottom: 1px solid #edf1f8; color: #081a56; background: transparent; text-align: left; cursor: pointer; }
+.css-academic-calendar__event-row:last-child { border-bottom: 0; }
+.css-academic-calendar__event-row strong, .css-academic-calendar__event-row small { display: block; }
+.css-academic-calendar__event-row strong { font-size: 13px; }
+.css-academic-calendar__event-row small { margin-top: 3px; color: #647aa2; font-size: 11px; }
+.css-academic-calendar__detail-list { display: grid; gap: 12px; margin: 22px 0; }
+.css-academic-calendar__detail-list div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.css-academic-calendar__detail-list dt { color: #647aa2; font-size: 12px; font-weight: 800; }
+.css-academic-calendar__detail-list dd { margin: 0; color: #081a56; font-size: 14px; }
+.css-academic-calendar__dialog button.is-danger { color: #fff; background: #c62828; border-color: #c62828; }
+.css-academic-calendar__management-panel { padding: 26px; border: 1px solid #d5e2f5; border-radius: 18px; background: #fff; box-shadow: 0 9px 20px rgb(29 71 127 / 5%); }
+.css-academic-calendar__management-panel > header { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 22px; }
+.css-academic-calendar__management-panel h2 { margin: 0; color: #081a56; font-size: 24px; }
+.css-academic-calendar__management-panel p { color: #59719f; }
+.css-academic-calendar__management-panel header button, .css-academic-calendar__management-panel form button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 9px; color: #fff; background: #08a53e; font: inherit; font-weight: 800; }
+.css-academic-calendar__management-panel form { display: grid; max-width: 760px; grid-template-columns: repeat(2, minmax(220px, 1fr)); align-items: end; gap: 22px 28px; }
+.css-academic-calendar__management-panel form > label:not(.css-academic-calendar__checkbox) { display: grid; gap: 8px; color: #081a56; font-size: 15px; font-weight: 800; }
+.css-academic-calendar__management-panel form > label:not(.css-academic-calendar__checkbox) select { width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 42px 0 16px; border: 1px solid #c9daf3; border-radius: 12px; color: #081a56; background: #fff; font: inherit; font-weight: 700; }
+.css-academic-calendar__management-panel form > .css-academic-calendar__checkbox { min-height: 30px; margin: 0; color: #081a56; font-size: 15px; font-weight: 700; }
+.css-academic-calendar__management-panel form > footer { display: flex; grid-column: 1 / -1; justify-content: flex-start; padding-top: 4px; }
+.css-academic-calendar__management-panel form > footer button { min-width: 190px; }
+.css-academic-calendar__management-list { display: grid; gap: 10px; }
+.css-academic-calendar__management-list article { display: flex; align-items: center; gap: 14px; padding: 15px; border: 1px solid #e0e9f7; border-radius: 11px; }
+.css-academic-calendar__management-list article > div { flex: 1; }
+.css-academic-calendar__management-list strong, .css-academic-calendar__management-list small { display: block; }
+.css-academic-calendar__management-list small { margin-top: 4px; color: #647aa2; }
+.css-academic-calendar__management-list article > span { color: #078d37; font-size: 12px; font-weight: 800; }
+.css-academic-calendar__management-list article button { min-height: 34px; padding: 0 10px; border: 1px solid #c9daf3; border-radius: 7px; color: #081a56; background: #fff; font: inherit; font-size: 12px; font-weight: 700; }
+.css-academic-calendar__empty-state { padding: 36px 18px; border-radius: 12px; color: #59719f; background: #f4f7fc; text-align: center; }
+.css-academic-calendar__dialog { width: min(760px, 100%); max-height: calc(100vh - 32px); box-sizing: border-box; overflow-y: auto; }
+.css-academic-calendar__dialog label { font-weight: 600; }
+.css-academic-calendar__dialog input, .css-academic-calendar__dialog select, .css-academic-calendar__dialog textarea { font-weight: 400; }
+.css-academic-calendar__calendar-head > div { display: flex; gap: 12px; }
+.css-academic-calendar__calendar-head > div button { width: 48px; height: 48px; border: 1px solid #c9daf3; border-radius: 12px; color: #081a56; background: #fff; font-size: 30px; font-weight: 800; line-height: 1; }
+.css-academic-calendar__calendar-head > div button:hover, .css-academic-calendar__calendar-head > div button:focus-visible, .css-academic-calendar__today:hover, .css-academic-calendar__today:focus-visible { border-color: #08a53e; color: #078d37; background: #eefaf1; }
+.css-academic-calendar__calendar-head .css-academic-calendar__today { width: 108px; height: 48px; border: 1px solid #c9daf3; border-radius: 12px; color: #081a56; background: #fff; font-size: 16px; font-weight: 800; }
+.css-academic-calendar__fullcalendar .fc .fc-col-header-cell-cushion { padding: 0 4px 18px; line-height: 1.2; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { padding-top: 7px; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-number { margin-top: 2px; }
+@media (max-width: 600px) {
+  .css-academic-calendar__calendar-head > div button { width: 38px; height: 38px; font-size: 24px; }
+  .css-academic-calendar__calendar-head .css-academic-calendar__today { width: 82px; height: 38px; font-size: 12px; }
+  .css-academic-calendar__fullcalendar .fc .fc-col-header-cell-cushion { padding-bottom: 12px; }
+  .css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { padding-top: 4px; }
+}
+@media (max-width: 700px) { .css-academic-calendar__form-grid { grid-template-columns: 1fr; gap: 0; } .css-academic-calendar__management-panel { padding: 18px 14px; } .css-academic-calendar__management-panel > header { flex-direction: column; } .css-academic-calendar__management-panel header button { width: 100%; } .css-academic-calendar__management-panel form { max-width: none; grid-template-columns: 1fr; gap: 16px; } .css-academic-calendar__management-panel form > footer { grid-column: auto; } .css-academic-calendar__management-panel form > footer button { width: 100%; } .css-academic-calendar__management-list article { align-items: flex-start; flex-wrap: wrap; } .css-academic-calendar__management-list article > div { min-width: 100%; } .css-academic-calendar__detail-list div { grid-template-columns: 1fr; gap: 3px; } }
+
+/* Main calendar surface: match the spacious approved month-view reference. */
+.css-academic-calendar__calendar-panel {
+  min-height: 760px;
+  padding: 30px 34px 34px;
+  border-radius: 24px;
+  box-shadow: 0 14px 28px rgb(29 71 127 / 6%);
+}
+.css-academic-calendar__calendar-head { margin-bottom: 20px; }
+.css-academic-calendar__calendar-head > div { gap: 16px; }
+.css-academic-calendar__calendar-head h2 { font-size: 32px; letter-spacing: -.035em; }
+.css-academic-calendar__calendar-head button { width: 62px; height: 58px; border-radius: 14px; font-size: 35px; font-weight: 800; }
+.css-academic-calendar__calendar-head .css-academic-calendar__today { width: 126px; height: 58px; padding: 0; border-radius: 14px; font-size: 19px; }
+.css-academic-calendar__fullcalendar .fc .fc-scrollgrid { border: 0; border-radius: 0; }
+.css-academic-calendar__fullcalendar .fc .fc-scrollgrid-section > * { border: 0; }
+.css-academic-calendar__fullcalendar .fc .fc-col-header-cell { border: 0; }
+.css-academic-calendar__fullcalendar .fc .fc-col-header-cell-cushion { padding: 0 4px 13px; font-size: 19px; font-weight: 500; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day { border: 0; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { min-height: 137px; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day-number { padding: 11px 4px; color: #0b2369; font-size: 22px; font-weight: 500; }
+.css-academic-calendar__fullcalendar .fc .fc-day-other .fc-daygrid-day-number { color: #0b2369; opacity: .55; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day.fc-day-today { background: transparent; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-day.fc-day-today .fc-daygrid-day-number { min-width: 0; min-height: 0; border-radius: 0; color: #0b2369; background: transparent; }
+.css-academic-calendar__fullcalendar .fc .fc-daygrid-event { margin-top: 4px; }
+.css-academic-calendar__fullcalendar .fc .css-academic-calendar__event-dot { margin: 0 5px 4px; border-radius: 12px; padding: 5px 8px; font-size: 11px; }
+@media (max-width: 900px) {
+  .css-academic-calendar__calendar-panel { min-height: 620px; padding: 24px 24px 28px; }
+  .css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { min-height: 108px; }
+}
+@media (max-width: 600px) {
+  .css-academic-calendar__calendar-panel { min-height: 440px; padding: 16px 10px 18px; border-radius: 16px; }
+  .css-academic-calendar__calendar-head { margin-bottom: 14px; }
+  .css-academic-calendar__calendar-head > div { gap: 8px; }
+  .css-academic-calendar__calendar-head h2 { font-size: 20px; }
+  .css-academic-calendar__calendar-head button { width: 38px; height: 36px; border-radius: 9px; font-size: 24px; }
+  .css-academic-calendar__calendar-head .css-academic-calendar__today { width: 72px; height: 36px; border-radius: 9px; font-size: 12px; }
+  .css-academic-calendar__fullcalendar .fc .fc-col-header-cell-cushion { padding-bottom: 8px; font-size: 11px; }
+  .css-academic-calendar__fullcalendar .fc .fc-daygrid-day-frame { min-height: 59px; }
+  .css-academic-calendar__fullcalendar .fc .fc-daygrid-day-number { padding: 6px 3px; font-size: 13px; }
+  .css-academic-calendar__fullcalendar .fc .css-academic-calendar__event-dot { margin: 0 2px 2px; padding: 0; }
+}

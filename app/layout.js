@@ -1,3 +1,4 @@
+import '@fullcalendar/react/skeleton.css';
 import './globals.css';
 
 export const metadata = {
